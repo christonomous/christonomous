@@ -19,7 +19,7 @@ A story of relentless learning, bold pivots, and the unwavering belief in automa
 
 * **The Foundation Years** — I always believed in automating the future and building a world that belongs to the people. My journey began as a call agent for web hosting and server administration. Even then, I knew everything I learned would become the foundation for understanding the technologies that shape our future.
 * **The Freelance Bridge** — Those early experiences became my vehicle. I transitioned into freelancing, mastering software development, product design, business operations, and branding. Each skill wasn't just a job—it was another tool for understanding how technology can serve humanity.
-* **The Crypto Awakening** — When I entered crypto, I knew I wanted to build machines that make money. I launched **Cunoro Finance** with its deflationary token *Bend*—an on-chain bonding treasury for arbitrage trading—and founded **ecosis Network**, now rebranded to **Autonomous Enterprises**.
+* **The Crypto Awakening** — When I entered crypto, I knew I wanted to build machines that make money. I launched **Cunoro Finance** with its deflationary token *Bend*—an on-chain bond treasury for arbitrage trading—and founded **ecosis Network**, now rebranded to **Autonomous Enterprises**.
 * **The Perfect Storm** — Every chapter wasn't random; it was preparation. Today, I'm combining software development, product design, business operations, AI, finance, and branding to make **automated finance accessible to everyone**. I believe financial markets shouldn't be out of reach for everyday people—for the average Joe, the right framework is simply missing. By giving everyone systematic, rule-based tools, we can unlock steady, automated market participation for all.
 
 ---
